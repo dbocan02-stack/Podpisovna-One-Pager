@@ -86,6 +86,16 @@
             font-size: 16px;
             color: var(--primary);
             letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-img {
+            height: 32px;
+            width: auto;
+            display: block;
+            object-fit: contain;
         }
 
         .partnership {
@@ -639,9 +649,13 @@
         <!-- Header Section -->
         <header class="header">
             <div class="logos">
-                <div class="logo-badge">PODPISOVNA</div>
+                <div class="logo-badge">
+                    <img src="bankid.svg" alt="BankID" class="logo-img">
+                </div>
                 <span class="partnership">×</span>
-                <div class="logo-badge">BankID</div>
+                <div class="logo-badge">
+                    <img src="podpisovna.svg" alt="Podpisovna" class="logo-img">
+                </div>
             </div>
             <h1 class="hero-title">
                 AML identifikace.<br>
@@ -674,7 +688,7 @@
                 <div class="section-subtitle">ŘEŠENÍ</div>
                 <h2 class="section-title">Jak to funguje? Jednoduše. Rychle. Online.</h2>
                 <p class="section-description">
-                    BankID ve spolupráci s Podpisovnou přináší řešení pro AML identifikaci, které zvládne váš klient sám odkudkoliv, během 4 minut.
+                    BankID ve spolupráci s Podpisovnou přináší řešení pro AML identifikaci, které zvládne váš klient sám odkudkoliv.
                 </p>
             </div>
             
@@ -780,24 +794,16 @@
                     <h3 class="benefit-title">Další využití</h3>
                     <p class="benefit-description">Podpisovnu můžete využít i pro podepisování daňových přiznání, plných mocí, smluv o zpracování osobních údajů (GDPR), mandátních smluv, interních dokumentů a jakýchkoliv dokumentů vyžadujících právně platný podpis.</p>
                 </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">🔄</span>
+                    <h3 class="benefit-title">Cena??</h3>
+                    <p class="benefit-description">....</p>
+                </div>
             </div>
         </section>
 
 
-        <!-- CTA Section -->
-        <section class="cta-section">
-            <h2 class="cta-title">Připraveni modernizovat<br>AML identifikaci?</h2>
-            <p class="cta-subtitle">Vyzkoušejte první identifikaci zdarma a přesvědčte se sami.</p>
-            <div class="cta-buttons">
-                <a href="https://www.podpisovna.cz/aml-reseni" class="btn btn-primary">
-                    🚀 Vyzkoušet zdarma
-                </a>
-                <a href="https://www.podpisovna.cz/kontakt" class="btn btn-secondary">
-                    📞 Domluvit demo
-                </a>
-            </div>
-            <p class="cta-note">Žádné dlouhé smlouvy. Žádné složité nastavení. Začnete během 5 minut.</p>
-        </section>
+    
 
         <!-- Footer -->
         <footer class="footer">
@@ -818,9 +824,6 @@
                     <a href="tel:+420XXXXXXXXX">+420 XXX XXX XXX</a>
                     <a href="https://www.podpisovna.cz">www.podpisovna.cz</a>
                 </div>
-            </div>
-            <div class="footer-bottom">
-                © 2025 Podpisovna s.r.o. | <a href="https://www.bankid.cz" style="color: var(--accent); text-decoration: none;">BankID</a>
             </div>
         </footer>
     </div>
